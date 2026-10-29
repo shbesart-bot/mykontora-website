@@ -169,3 +169,5 @@ footer a{color:var(--muted)}
 .hub span{display:block;font-size:15px;color:var(--muted)}
 .home-guides{display:flex;flex-wrap:wrap;gap:8px 10px;list-style:none;padding:0;margin:18px 0 0}
 .home-guides a{display:inline-block;border:1px solid var(--rule);border-radius:999px;padding:6px 14px;font-size:15px;text-decoration:none;background:var(--sheet)}
+
+.h1-kicker{display:block;font-size:clamp(15px,1.6vw,18px);letter-spacing:.04em;text-transform:uppercase;font-weight:700;color:var(--muted);margin-bottom:14px}
