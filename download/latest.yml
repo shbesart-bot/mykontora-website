@@ -1,8 +1,8 @@
-version: 1.1.4
+version: 1.1.5
 files:
-  - url: https://github.com/shbesart-bot/kontora-download/releases/download/v1.1.4/Kontora-Setup-1.1.4.exe
-    sha512: nN6uYqU7ytKG71JpS/QcY60qPo9xaICzTwKWG689XsQUujmfWCBb6O64cC9bd56750RTu+WnrzNsiEieH9wtWw==
-    size: 164872202
-path: https://github.com/shbesart-bot/kontora-download/releases/download/v1.1.4/Kontora-Setup-1.1.4.exe
-sha512: nN6uYqU7ytKG71JpS/QcY60qPo9xaICzTwKWG689XsQUujmfWCBb6O64cC9bd56750RTu+WnrzNsiEieH9wtWw==
-releaseDate: '2026-10-21T08:31:28.578Z'
+  - url: https://github.com/shbesart-bot/kontora-download/releases/download/v1.1.5/Kontora-Setup-1.1.5.exe
+    sha512: dmGWL5PeXrRth/OEb99Oyek73G1z8zdMiswHulN5XO98UE0tdoBfnqLm0Rfro9fKCnb+aM1EbkLmCRYDmBqqwg==
+    size: 166766596
+path: https://github.com/shbesart-bot/kontora-download/releases/download/v1.1.5/Kontora-Setup-1.1.5.exe
+sha512: dmGWL5PeXrRth/OEb99Oyek73G1z8zdMiswHulN5XO98UE0tdoBfnqLm0Rfro9fKCnb+aM1EbkLmCRYDmBqqwg==
+releaseDate: '2026-11-04T09:15:31.185Z'

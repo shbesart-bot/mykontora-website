@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/schibsted-grotesk-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Kontora", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "BusinessApplication", "description": "Rechnungs- und Buchhaltungsprogramm für Selbstständige, Kleinunternehmer und kleine Firmen: Rechnungen, E-Rechnung (XRechnung/ZUGFeRD), Belege, Mahnungen, EÜR und DATEV-Export. Läuft lokal auf Windows.", "offers": [{"@type": "Offer", "price": "0", "priceCurrency": "EUR", "name": "Kostenlos"}, {"@type": "Offer", "price": "9.90", "priceCurrency": "EUR", "name": "Pro monatlich"}, {"@type": "Offer", "price": "99", "priceCurrency": "EUR", "name": "Pro jährlich"}], "publisher": {"@type": "Organization", "name": "NovaWorks", "email": "info@novaworks-it.de"}, "url": "https://mykontora.de/", "softwareVersion": "1.1.4", "inLanguage": "de", "downloadUrl": "https://github.com/shbesart-bot/kontora-download/releases/download/v1.1.4/Kontora-Setup-1.1.4.exe", "applicationSubCategory": "Rechnungsprogramm, Buchhaltungssoftware"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Kontora", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "BusinessApplication", "description": "Rechnungs- und Buchhaltungsprogramm für Selbstständige, Kleinunternehmer und kleine Firmen: Rechnungen, E-Rechnung (XRechnung/ZUGFeRD), Belege, Mahnungen, EÜR und DATEV-Export. Läuft lokal auf Windows.", "offers": [{"@type": "Offer", "price": "0", "priceCurrency": "EUR", "name": "Kostenlos"}, {"@type": "Offer", "price": "9.90", "priceCurrency": "EUR", "name": "Pro monatlich"}, {"@type": "Offer", "price": "99", "priceCurrency": "EUR", "name": "Pro jährlich"}], "publisher": {"@type": "Organization", "name": "NovaWorks", "email": "info@novaworks-it.de"}, "url": "https://mykontora.de/", "softwareVersion": "1.1.5", "inLanguage": "de", "downloadUrl": "https://github.com/shbesart-bot/kontora-download/releases/download/v1.1.5/Kontora-Setup-1.1.5.exe", "applicationSubCategory": "Rechnungsprogramm, Buchhaltungssoftware"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ersetzt Kontora meinen Steuerberater?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Kontora erledigt die laufende Buchhaltung und bereitet alles so vor, dass dein Steuerberater es direkt übernehmen kann (DATEV-Export, Steuerberater-Paket). Die Steuererklärung und die Abgabe der Umsatzsteuer-Voranmeldung macht weiterhin er oder du über ELSTER."}}, {"@type": "Question", "name": "Wo liegen meine Daten?", "acceptedAnswer": {"@type": "Answer", "text": "In einer Datenbank-Datei auf deinem PC unter %APPDATA%\\Kontora\\daten. Wir haben keinen Zugriff darauf. Mach regelmäßig eine Sicherung unter Einstellungen → Datensicherung."}}, {"@type": "Question", "name": "Was passiert, wenn ich Pro kündige?", "acceptedAnswer": {"@type": "Answer", "text": "Kontora wechselt zurück in den kostenlosen Tarif. Alle Rechnungen, Belege und Kontakte bleiben erhalten und lesbar. Schließt du Pro später wieder ab, gilt dein alter Lizenzschlüssel weiter."}}, {"@type": "Question", "name": "Kann ich Kontora auf zwei Rechnern nutzen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Trage auf dem zweiten Rechner deinen Lizenzschlüssel aus der Kauf-E-Mail ein. Die Daten sind pro Rechner getrennt; zum Umziehen nimmst du die Datensicherung mit."}}, {"@type": "Question", "name": "Warum warnt Windows beim Installieren?", "acceptedAnswer": {"@type": "Answer", "text": "Windows warnt bei neuen Programmen, die noch nicht oft heruntergeladen wurden. Kontora ist sicher; klicke auf „Weitere Informationen“ und „Trotzdem ausführen“."}}, {"@type": "Question", "name": "Gibt es Kontora für Mac oder als App im Browser?", "acceptedAnswer": {"@type": "Answer", "text": "Noch nicht. Kontora läuft derzeit unter Windows. Schreib uns an info@novaworks-it.de, wenn du eine Mac-Version brauchst."}}]}</script>
 </head>
 <body>
@@ -80,12 +80,13 @@
   <div class="feature">
     <div class="text">
       <h3>Belege, Bank und Auswertung</h3>
-      <p>Kassenbon mit dem Handy fotografieren – Kontora Scan schneidet ihn zu, verschlüsselt ihn und schickt ihn an deinen PC. Dort liest Kontora Betrag, Datum, Steuersatz und Händler aus und schlägt das Konto vor. Bankumsätze per CSV einlesen und offenen Rechnungen zuordnen.</p>
+      <p>Kassenbon mit dem Handy fotografieren – Kontora Scan schneidet ihn zu, verschlüsselt ihn und schickt ihn an deinen PC. Dort liest Kontora Betrag, Datum, Steuersatz und Händler aus und schlägt das Konto vor. Bankumsätze direkt aus dem Online-Banking abrufen (FinTS mit PIN/TAN, in Pro) oder per CSV einlesen und offenen Rechnungen zuordnen.</p>
       <ul>
         <li>Einnahmen-Überschuss-Rechnung und Umsatzsteuer-Voranmeldung vorbereitet</li>
         <li>DATEV-Export und Steuerberater-Paket als ZIP</li>
         <li>Digitales Kassenbuch, Anlagen mit Abschreibung (AfA/GWG)</li>
         <li>Belege per E-Mail weiterleiten, Bankabgleich mit Vorschlägen</li>
+        <li>Kontoabruf direkt von der Bank (FinTS/HBCI mit PIN/TAN, nur Umsätze, PIN wird nicht gespeichert)</li>
         <li>Mehrere Firmen in einer Installation, Umzug von sevDesk und lexoffice</li>
       </ul>
     </div>
@@ -150,12 +151,12 @@
 <section class="band" id="download"><div class="wrap dl">
   <div>
     <h2>Kontora herunterladen</h2>
-    <p class="intro">Version 1.1.4 für Windows, etwa 160 MB.</p>
+    <p class="intro">Version 1.1.5 für Windows, etwa 160 MB.</p>
     <div class="cta dl-cta">
-      <a class="btn" href="https://github.com/shbesart-bot/kontora-download/releases/download/v1.1.4/Kontora-Setup-1.1.4.exe" rel="nofollow">Kontora für Windows herunterladen</a>
+      <a class="btn" href="https://github.com/shbesart-bot/kontora-download/releases/download/v1.1.5/Kontora-Setup-1.1.5.exe" rel="nofollow">Kontora für Windows herunterladen</a>
     </div>
     <ol class="steps">
-      <li>Datei <strong>Kontora-Setup-1.1.4.exe</strong> öffnen.</li>
+      <li>Datei <strong>Kontora-Setup-1.1.5.exe</strong> öffnen.</li>
       <li>Zeigt Windows „Der Computer wurde durch Windows geschützt“, auf „Weitere Informationen“ und dann „Trotzdem ausführen“ klicken.</li>
       <li>Installieren. Beim ersten Start legst du dein Konto an und trägst deine Firmendaten ein.</li>
     </ol>
