@@ -5,7 +5,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kontora: Rechnungs- und Buchhaltungsprogramm für Windows</title>
-<meta name="description" content="Rechnungsprogramm und Buchhaltung für Selbstständige, Kleinunternehmer und kleine Firmen: Rechnungen, E-Rechnung, Belege, Mahnungen, EÜR und DATEV-Export. Läuft offline auf Windows – kostenlos starten, ohne Anmeldung.">
+<meta name="description" content="Rechnungsprogramm und Buchhaltung für Selbstständige, Kleinunternehmer und kleine Firmen: Rechnungen, E-Rechnung, Belege, Kontoabruf per FinTS, EÜR und DATEV-Export. Läuft lokal auf Windows – kostenlos starten, ohne Anmeldung.">
 <meta name="theme-color" content="#17344a">
 <link rel="canonical" href="https://mykontora.de/">
 <link rel="icon" href="favicon-32.png" sizes="32x32">
@@ -13,14 +13,14 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
 <meta property="og:title" content="Kontora: Rechnungs- und Buchhaltungsprogramm für Windows">
-<meta property="og:description" content="Rechnungen, E-Rechnung, Belege und DATEV-Export. Läuft auf deinem PC, deine Daten bleiben bei dir. Kostenlos starten.">
+<meta property="og:description" content="Rechnungen, E-Rechnung, Belege, Kontoabruf direkt von der Bank und DATEV-Export. Läuft auf deinem PC, deine Daten bleiben bei dir. Kostenlos starten.">
 <meta property="og:url" content="https://mykontora.de/">
 <meta property="og:image" content="https://mykontora.de/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/schibsted-grotesk-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Kontora", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "BusinessApplication", "description": "Rechnungs- und Buchhaltungsprogramm für Selbstständige, Kleinunternehmer und kleine Firmen: Rechnungen, E-Rechnung (XRechnung/ZUGFeRD), Belege, Mahnungen, EÜR und DATEV-Export. Läuft lokal auf Windows.", "offers": [{"@type": "Offer", "price": "0", "priceCurrency": "EUR", "name": "Kostenlos"}, {"@type": "Offer", "price": "9.90", "priceCurrency": "EUR", "name": "Pro monatlich"}, {"@type": "Offer", "price": "99", "priceCurrency": "EUR", "name": "Pro jährlich"}], "publisher": {"@type": "Organization", "name": "NovaWorks", "email": "info@novaworks-it.de"}, "url": "https://mykontora.de/", "softwareVersion": "1.1.5", "inLanguage": "de", "downloadUrl": "https://github.com/shbesart-bot/kontora-download/releases/download/v1.1.5/Kontora-Setup-1.1.5.exe", "applicationSubCategory": "Rechnungsprogramm, Buchhaltungssoftware"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ersetzt Kontora meinen Steuerberater?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Kontora erledigt die laufende Buchhaltung und bereitet alles so vor, dass dein Steuerberater es direkt übernehmen kann (DATEV-Export, Steuerberater-Paket). Die Steuererklärung und die Abgabe der Umsatzsteuer-Voranmeldung macht weiterhin er oder du über ELSTER."}}, {"@type": "Question", "name": "Wo liegen meine Daten?", "acceptedAnswer": {"@type": "Answer", "text": "In einer Datenbank-Datei auf deinem PC unter %APPDATA%\\Kontora\\daten. Wir haben keinen Zugriff darauf. Mach regelmäßig eine Sicherung unter Einstellungen → Datensicherung."}}, {"@type": "Question", "name": "Was passiert, wenn ich Pro kündige?", "acceptedAnswer": {"@type": "Answer", "text": "Kontora wechselt zurück in den kostenlosen Tarif. Alle Rechnungen, Belege und Kontakte bleiben erhalten und lesbar. Schließt du Pro später wieder ab, gilt dein alter Lizenzschlüssel weiter."}}, {"@type": "Question", "name": "Kann ich Kontora auf zwei Rechnern nutzen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Trage auf dem zweiten Rechner deinen Lizenzschlüssel aus der Kauf-E-Mail ein. Die Daten sind pro Rechner getrennt; zum Umziehen nimmst du die Datensicherung mit."}}, {"@type": "Question", "name": "Warum warnt Windows beim Installieren?", "acceptedAnswer": {"@type": "Answer", "text": "Windows warnt bei neuen Programmen, die noch nicht oft heruntergeladen wurden. Kontora ist sicher; klicke auf „Weitere Informationen“ und „Trotzdem ausführen“."}}, {"@type": "Question", "name": "Gibt es Kontora für Mac oder als App im Browser?", "acceptedAnswer": {"@type": "Answer", "text": "Noch nicht. Kontora läuft derzeit unter Windows. Schreib uns an info@novaworks-it.de, wenn du eine Mac-Version brauchst."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kann Kontora meine Kontoumsätze direkt von der Bank abrufen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, in Kontora Pro. Kontora verbindet sich per FinTS (HBCI) mit PIN/TAN direkt von deinem PC mit deiner Bank, ruft Umsätze und Kontostand ab und gleicht sie mit Rechnungen und Belegen ab. Die PIN wird nicht gespeichert. Im kostenlosen Tarif liest du Umsätze per CSV ein."}}, {"@type": "Question", "name": "Ersetzt Kontora meinen Steuerberater?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Kontora erledigt die laufende Buchhaltung und bereitet alles so vor, dass dein Steuerberater es direkt übernehmen kann (DATEV-Export, Steuerberater-Paket). Die Steuererklärung und die Abgabe der Umsatzsteuer-Voranmeldung macht weiterhin er oder du über ELSTER."}}, {"@type": "Question", "name": "Wo liegen meine Daten?", "acceptedAnswer": {"@type": "Answer", "text": "In einer Datenbank-Datei auf deinem PC unter %APPDATA%\\Kontora\\daten. Wir haben keinen Zugriff darauf. Mach regelmäßig eine Sicherung unter Einstellungen → Datensicherung."}}, {"@type": "Question", "name": "Was passiert, wenn ich Pro kündige?", "acceptedAnswer": {"@type": "Answer", "text": "Kontora wechselt zurück in den kostenlosen Tarif. Alle Rechnungen, Belege und Kontakte bleiben erhalten und lesbar. Schließt du Pro später wieder ab, gilt dein alter Lizenzschlüssel weiter."}}, {"@type": "Question", "name": "Kann ich Kontora auf zwei Rechnern nutzen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Trage auf dem zweiten Rechner deinen Lizenzschlüssel aus der Kauf-E-Mail ein. Die Daten sind pro Rechner getrennt; zum Umziehen nimmst du die Datensicherung mit."}}, {"@type": "Question", "name": "Warum warnt Windows beim Installieren?", "acceptedAnswer": {"@type": "Answer", "text": "Windows warnt bei neuen Programmen, die noch nicht oft heruntergeladen wurden. Kontora ist sicher; klicke auf „Weitere Informationen“ und „Trotzdem ausführen“."}}, {"@type": "Question", "name": "Gibt es Kontora für Mac oder als App im Browser?", "acceptedAnswer": {"@type": "Answer", "text": "Noch nicht. Kontora läuft derzeit unter Windows. Schreib uns an info@novaworks-it.de, wenn du eine Mac-Version brauchst."}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Zum Inhalt springen</a>
@@ -86,7 +86,7 @@
         <li>DATEV-Export und Steuerberater-Paket als ZIP</li>
         <li>Digitales Kassenbuch, Anlagen mit Abschreibung (AfA/GWG)</li>
         <li>Belege per E-Mail weiterleiten, Bankabgleich mit Vorschlägen</li>
-        <li>Kontoabruf direkt von der Bank (FinTS/HBCI mit PIN/TAN, nur Umsätze, PIN wird nicht gespeichert)</li>
+        <li>Kontoabruf direkt von der Bank (FinTS/HBCI mit PIN/TAN, nur Umsätze, PIN wird nicht gespeichert) – <a href="buchhaltung-bankanbindung.html">so funktioniert’s</a></li>
         <li>Mehrere Firmen in einer Installation, Umzug von sevDesk und lexoffice</li>
       </ul>
     </div>
@@ -175,6 +175,7 @@
 <section class="band" id="fragen"><div class="wrap">
   <h2>Häufige Fragen</h2>
   <div class="faq">
+    <details><summary>Kann Kontora meine Kontoumsätze direkt von der Bank abrufen?</summary><p>Ja, in Kontora Pro. Kontora verbindet sich per FinTS (HBCI) mit PIN/TAN direkt von deinem PC mit deiner Bank, ruft Umsätze und Kontostand ab und gleicht sie mit Rechnungen und Belegen ab. Die PIN wird nicht gespeichert. Im kostenlosen Tarif liest du Umsätze per CSV ein. <a href="buchhaltung-bankanbindung.html">Mehr zur Bankanbindung</a></p></details>
     <details><summary>Ersetzt Kontora meinen Steuerberater?</summary><p>Nein. Kontora erledigt die laufende Buchhaltung und bereitet alles so vor, dass dein Steuerberater es direkt übernehmen kann (DATEV-Export, Steuerberater-Paket). Die Steuererklärung und die Abgabe der Umsatzsteuer-Voranmeldung macht weiterhin er oder du über ELSTER.</p></details>
     <details><summary>Wo liegen meine Daten?</summary><p>In einer Datenbank-Datei auf deinem PC unter %APPDATA%\Kontora\daten. Wir haben keinen Zugriff darauf. Mach regelmäßig eine Sicherung unter Einstellungen → Datensicherung.</p></details>
     <details><summary>Was passiert, wenn ich Pro kündige?</summary><p>Kontora wechselt zurück in den kostenlosen Tarif. Alle Rechnungen, Belege und Kontakte bleiben erhalten und lesbar. Schließt du Pro später wieder ab, gilt dein alter Lizenzschlüssel weiter.</p></details>
@@ -204,6 +205,7 @@
   <a href="mahnung-schreiben.html">Mahnung schreiben</a>
   <a href="e-rechnung-erstellen.html">E-Rechnung</a>
   <a href="euer-software.html">EÜR-Software</a>
+  <a href="buchhaltung-bankanbindung.html">Bankanbindung (FinTS)</a>
   <a href="impressum.html">Impressum</a>
   <a href="datenschutz.html">Datenschutz</a>
   <a href="agb.html">AGB</a>
